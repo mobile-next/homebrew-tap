@@ -2,28 +2,28 @@
 class Mobilenext < Formula
   desc "Command-line for the Mobile Next cloud"
   homepage "https://github.com/mobile-next/mobilenext-cli"
-  version "0.9.0"
+  version "0.10.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mobile-next/mobilenext-cli/releases/download/v0.9.0/mobilenext-0.9.0-macos-arm64.zip"
-      sha256 "c4bc1365e687879976edb008e3cad1a4b23370d0864e7f725e79c3b099dbc613"
+      url "https://github.com/mobile-next/mobilenext-cli/releases/download/v0.10.0/mobilenext-0.10.0-macos-arm64.zip"
+      sha256 "d21dd2fa5648268248320e4894a6210efc0d2dcce52627e00e5d8e423185211e"
     end
     on_intel do
-      url "https://github.com/mobile-next/mobilenext-cli/releases/download/v0.9.0/mobilenext-0.9.0-macos-amd64.zip"
-      sha256 "7e562ab64831e8ef8078554fb3d6bf7614be4c7a1e08db3ca5b81a979e01f9d6"
+      url "https://github.com/mobile-next/mobilenext-cli/releases/download/v0.10.0/mobilenext-0.10.0-macos-amd64.zip"
+      sha256 "a4803d495bc2b7afa3e74f75ac6770eeedb50d1a994095bef828a9d05aa2a812"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mobile-next/mobilenext-cli/releases/download/v0.9.0/mobilenext-0.9.0-linux-arm64.zip"
-      sha256 "be9a8d5e8e36e564f7730b96fa7d6699cbcd6303309e82f5caaf0bba6e8ef2f6"
+      url "https://github.com/mobile-next/mobilenext-cli/releases/download/v0.10.0/mobilenext-0.10.0-linux-arm64.zip"
+      sha256 "0288d649e32aea81aa3805748c41631429f639617b327c2e86e431890227194b"
     end
     on_intel do
-      url "https://github.com/mobile-next/mobilenext-cli/releases/download/v0.9.0/mobilenext-0.9.0-linux-amd64.zip"
-      sha256 "32073ea683a3adbc733f0a56ebad880b8acf5f28ba13d47c02cb254dce64cd8a"
+      url "https://github.com/mobile-next/mobilenext-cli/releases/download/v0.10.0/mobilenext-0.10.0-linux-amd64.zip"
+      sha256 "55f3f7a44d36bf7fa694fc116ff5cea1168fe8649403855d79f5642163192af9"
     end
   end
 
